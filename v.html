@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Venkadesh R | AFC Expert</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* BODY */
+body {
+    background: #f4f7fb;
+    color: #333;
+    scroll-behavior: smooth;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: 80px 20px;
+    background: linear-gradient(135deg, #1f3c88, #4b6cb7);
+    color: white;
+    flex-wrap: wrap;
+    animation: fadeIn 1.2s ease-in-out;
+}
+
+.profile-img {
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    border: 5px solid white;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.profile-img:hover {
+    transform: scale(1.08);
+}
+
+header h1 {
+    font-size: 38px;
+}
+
+header p {
+    margin-top: 8px;
+    font-weight: 300;
+}
+
+/* NAV */
+nav {
+    background: #0f2557;
+    text-align: center;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #ffcc00;
+}
+
+/* SECTION */
+section {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 20px;
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.8s ease;
+}
+
+section.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* CARD */
+.card {
+    background: white;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+h2 {
+    color: #1f3c88;
+    margin-bottom: 15px;
+}
+
+ul {
+    line-height: 1.7;
+}
+
+/* FOOTER */
+footer {
+    background: #1f3c88;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="profile.jpg" alt="Venkadesh R" class="profile-img">
+    <div>
+        <h1>Venkadesh R</h1>
+        <p>MSS AFC Expert Engineer | AFC Trainer</p>
+        <p>Email: venkadeshravi@gmail.com</p>
+    </div>
+</header>
+
+<nav>
+    <a href="#summary">Summary</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="summary" class="card">
+<h2>Summary</h2>
+<p>
+AFC Expert with 10+ years of experience in system design, testing, and maintenance. Specialized in ABT, CBT, EMV, QR ticketing and CCHS systems.
+</p>
+</section>
+
+<section id="experience" class="card">
+<h2>Experience</h2>
+<ul>
+<li>MSS AFC Expert Engineer – Dhaka Metro</li>
+<li>AFC Trainer – GMRC</li>
+<li>Commissioned 86 Metro Stations</li>
+<li>Handled SCU, CCU, networking and system integration</li>
+</ul>
+</section>
+
+<section id="skills" class="card">
+<h2>Skills</h2>
+<ul>
+<li>AFC Systems, EMV, QR, NCMC</li>
+<li>Oracle DBA, Linux, Windows</li>
+<li>Networking & Integration</li>
+<li>Testing & Commissioning</li>
+</ul>
+</section>
+
+<section id="education" class="card">
+<h2>Education</h2>
+<ul>
+<li>B.E Electrical Engineering</li>
+<li>LLB Degree</li>
+</ul>
+</section>
+
+<section id="contact" class="card">
+<h2>Contact</h2>
+<p>Email: venkadeshravi@gmail.com</p>
+<p>Phone: +91 9444002602</p>
+</section>
+
+<footer>
+© 2026 Venkadesh R | Portfolio
+</footer>
+
+<script>
+const sections = document.querySelectorAll("section");
+
+window.addEventListener("scroll", () => {
+    sections.forEach(sec => {
+        const top = window.scrollY;
+        const offset = sec.offsetTop - 400;
+        const height = sec.offsetHeight;
+
+        if (top >= offset && top < offset + height) {
+            sec.classList.add("show");
+        }
+    });
+});
+</script>
+
+</body>
+</html>
